@@ -3,378 +3,254 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Siddharth K K | Personal Portfolio</title>
+    <title>Siddharth K K | Portfolio</title>
 
     <style>
+        :root {
+            --bg-main: #0f172a;
+            --bg-card: #1e293b;
+            --border-subtle: #334155;
+            --accent: #38bdf8;
+            --btn-bg: #0284c7;
+            --btn-hover: #0369a1;
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+        }
+
         * {
             box-sizing: border-box;
         }
 
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: white;
-            text-align: center;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.6;
         }
 
         header {
-            background: #1e293b;
-            padding: 50px 20px;
+            background: var(--bg-card);
+            padding: 48px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-subtle);
         }
 
-        h1 {
-            color: #38bdf8;
-            font-size: 32px;
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 2.25rem;
+            color: var(--accent);
         }
 
-        h2 {
-            color: #38bdf8;
+        header h3 {
+            margin: 0 0 12px;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        header p {
+            margin: 0 auto;
+            max-width: 600px;
+            color: var(--text-secondary);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 24px 16px;
         }
 
         section {
-            padding: 25px;
-            margin: 20px;
-            background: #1e293b;
-            border-radius: 15px;
+            padding: 28px 24px;
+            margin-bottom: 24px;
+            background: var(--bg-card);
+            border-radius: 14px;
+            border: 1px solid var(--border-subtle);
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 14px;
+            font-size: 1.4rem;
+            color: var(--accent);
+        }
+
+        p {
+            margin: 0 auto;
+            max-width: 680px;
+            color: var(--text-secondary);
         }
 
         a {
-            color: #38bdf8;
+            color: var(--accent);
         }
 
-        .project, .certificate {
-            background: #0f172a;
-            padding: 20px;
-            margin: 15px 0;
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+            margin: 12px 0 0;
+        }
+
+        .skills-list li {
+            background: var(--bg-main);
+            border: 1px solid var(--border-subtle);
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+        }
+
+        .project {
+            background: var(--bg-main);
+            padding: 22px;
+            margin: 16px auto 0;
+            max-width: 740px;
             border-radius: 12px;
-            border: 1px solid #334155;
+            border: 1px solid var(--border-subtle);
+            text-align: left;
+            transition: transform 0.2s ease, border-color 0.2s ease;
         }
 
-        .project h3, .certificate h3 {
-            color: #f8fafc;
+        .project:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent);
         }
 
-        .project p, .certificate p {
-            color: #cbd5e1;
-            line-height: 1.6;
+        .project h3 {
+            margin: 0 0 8px;
+            color: var(--text-primary);
+            font-size: 1.15rem;
+        }
+
+        .project p {
+            margin: 0;
+            max-width: none;
+            color: var(--text-secondary);
         }
 
         .project a {
             display: inline-block;
-            margin-top: 10px;
+            margin-top: 14px;
             padding: 10px 18px;
-            background: #0284c7;
-            color: white;
+            background: var(--btn-bg);
+            color: #ffffff;
             text-decoration: none;
             border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            transition: background 0.2s ease;
         }
 
         .project a:hover {
-            background: #0369a1;
-        }
-
-        .contact-info p {
-            line-height: 2;
-            color: #cbd5e1;
-            overflow-wrap: anywhere;
-        }
-
-        .contact-info a {
-            color: #38bdf8;
-            text-decoration: none;
-        }
-
-        .certificate p {
-            margin: 8px 0;
+            background: var(--btn-hover);
         }
 
         footer {
-            padding: 20px;
-            color: #94a3b8;
+            padding: 24px 16px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
         }
-
     </style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
-
     <header>
         <h1>Hi, I'm Siddharth K K</h1>
-
-        <h3>Computer Science Student</h3>
-
-        <p>
-            Welcome to my personal portfolio website!
-        </p>
+        <h3>B.Tech CSBS Student · KPRIET</h3>
+        <p>Welcome to my personal portfolio website showcasing my projects, skills, and engineering work.</p>
     </header>
 
-
-    <!-- ABOUT ME -->
-
-    <section>
-
-        <h2>About Me</h2>
-
-        <p>
-            I am a Computer Science student interested in
-            programming, technology and software development.
-        </p>
-
-    </section>
-
-
-    <!-- SKILLS -->
-
-    <section>
-
-        <h2>My Skills</h2>
-
-        <p>
-            C Programming | Python | MATLAB | HTML | CSS
-        </p>
-
-    </section>
-
-
-    <!-- PROJECTS -->
-
-    <section>
-
-        <h2>My Projects</h2>
-
-        <div class="project">
-
-            <h3>01. Aero Delivery System</h3>
-
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
             <p>
-                An autonomous drone delivery system designed
-                to reduce urban traffic congestion and improve
-                package security through automated delivery
-                stations and OTP verification.
+                I am a B.Tech Computer Science and Business Systems student at KPR Institute of Engineering
+                and Technology, interested in software development, automation, embedded systems, and practical problem-solving.
             </p>
+        </section>
 
-            <a href="https://github.com/siddharth1707kk-svg/Aero-delivery-system"
-               target="_blank" rel="noopener noreferrer">
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul class="skills-list">
+                <li>C Programming</li>
+                <li>Python</li>
+                <li>MATLAB &amp; Simulink</li>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </section>
 
-                View Project
+        <section id="projects">
+            <h2>My Projects</h2>
 
-            </a>
+            <div class="project">
+                <h3>01. Aero Delivery System</h3>
+                <p>
+                    An autonomous aerial logistics concept designed to reduce urban road traffic congestion
+                    and improve package security through automated delivery stations and OTP verification.
+                </p>
+                <a href="https://github.com/siddharth1707kk-svg/Aero-delivery-system"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project
+                </a>
+            </div>
 
-        </div>
+            <div class="project">
+                <h3>02. Password Security and User Authentication</h3>
+                <p>
+                    A C programming application featuring user registration, login, password hashing,
+                    admin controls, and persistent data storage.
+                </p>
+                <a href="https://github.com/siddharth1707kk-svg/Password-Security-and-User-Authentication"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project
+                </a>
+            </div>
 
+            <div class="project">
+                <h3>03. TATHASTU – Pyrorefine</h3>
+                <p>
+                    A plastic waste-to-fuel concept focused on waste collection, pyrolysis, post-pyrolysis
+                    refining, and fractional distillation for sustainable fuel recovery.
+                </p>
+                <a href="https://github.com/siddharth1707kk-svg/TATHASTU-Pyrorefine"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project
+                </a>
+            </div>
 
-        <div class="project">
+            <div class="project">
+                <h3>04. Georover</h3>
+                <p>
+                    An autonomous obstacle-avoiding and GPS-enabled 4WD rover prototype built with an
+                    Arduino UNO, NEO-6M GPS module, HC-SR04 ultrasonic sensor, L298N motor driver, buck
+                    converter, and four DC motors.
+                </p>
+                <a href="https://github.com/siddharth1707kk-svg/Georover"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project
+                </a>
+            </div>
+        </section>
 
-            <h3>02. Password Security and User Authentication</h3>
+        <section id="certifications">
+            <h2>My Certifications</h2>
+            <ul class="skills-list">
+                <li>MATLAB Onramp</li>
+                <li>Simulink Onramp</li>
+                <li>Digital Marketing (UniAthena)</li>
+            </ul>
+        </section>
 
+        <section id="contact">
+            <h2>Contact</h2>
             <p>
-                A C programming application featuring user
-                registration, login, password hashing,
-                admin controls and persistent data storage.
-            </p>
-
-            <a href="https://github.com/siddharth1707kk-svg/Password-Security-and-User-Authentication"
-               target="_blank" rel="noopener noreferrer">
-
-                View Project
-
-            </a>
-
-        </div>
-
-
-        <div class="project">
-
-            <h3>03. TATHASTU – Pyrorefine</h3>
-
-            <p>
-                A smart plastic waste management concept
-                focused on waste collection, segregation,
-                recycling and sustainable fuel recovery
-                through authorised technology.
-            </p>
-
-            <a href="https://github.com/siddharth1707kk-svg/TATHASTU-Pyrorefine"
-               target="_blank" rel="noopener noreferrer">
-
-                View Project
-
-            </a>
-
-        </div>
-
-
-         <div class="project">
-
-            <h4>04. GeoRover</h4>
-
-            <p>Autonomous Obstacle Avoiding and GPS Enabled 4WD Rover
-            </p>
-
-            <a href="https://github.com/siddharth1707kk-svg/Georover">
-
-                View Project
-
-            </a>
-
-        </div>
-
-
-    </section>
-
-
-    <!-- CERTIFICATIONS -->
-
-    <section>
-
-        <h2>My Certifications</h2>
-
-
-        <div class="certificate">
-
-            <h3>01. Simulink Onramp</h3>
-
-            <p>
-                <strong>Issued By:</strong> MathWorks
-            </p>
-
-            <p>
-                <strong>Completion Date:</strong>
-                15 November 2026
-            </p>
-
-            <p>
-                Course Completion Certificate
-            </p>
-
-        </div>
-
-
-        <div class="certificate">
-
-            <h3>02. MATLAB Onramp</h3>
-
-            <p>
-                <strong>Issued By:</strong> MathWorks
-            </p>
-
-            <p>
-                <strong>Completion Date:</strong>
-                28 September 2026
-            </p>
-
-            <p>
-                Course Completion Certificate
-            </p>
-
-        </div>
-
-
-        <div class="certificate">
-
-            <h3>
-                03. Oracle Cloud Infrastructure
-                Certified AI Foundations Associate
-            </h3>
-
-            <p>
-                <strong>Issued By:</strong> Oracle University
-            </p>
-
-            <p>
-                <strong>Issue Date:</strong>
-                20 December 2026
-            </p>
-
-            <p>
-                <strong>Valid Until:</strong>
-                20 December 2028
-            </p>
-
-            <p>
-                Oracle Certified Foundations Associate
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT INFORMATION -->
-
-    <section class="contact-info">
-
-        <h2>Contact Me</h2>
-
-        <p>
-
-            <strong>Email:</strong>
-
-            <a href="mailto:Siddharth1707kk@gmail.com">
-
-                Siddharth1707kk@gmail.com
-
-            </a>
-
-        </p>
-
-
-        <p>
-
-            <strong>Phone:</strong>
-
-            <a href="tel:8122827766">
-
-                8122827766
-
-            </a>
-
-        </p>
-
-
-        <p>
-
-            <strong>GitHub:</strong>
-
-            <a href="https://github.com/siddharth1707kk-svg"
-               target="_blank" rel="noopener noreferrer">
-
-                Visit My GitHub Profile
-
-            </a>
-
-        </p>
-
-
-        <p>
-
-            <strong>LinkedIn:</strong>
-
-            <a href="https://www.linkedin.com/in/siddharth-k-k-543849414/"
-               target="_blank" rel="noopener noreferrer">
-
-                Visit My LinkedIn Profile
-
-            </a>
-
-        </p>
-
-    </section>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <p>
-            © 2026 Siddharth K K | My Portfolio
-        </p>
-
-    </footer>
-
-</body>
-</html>
+                GitHub
